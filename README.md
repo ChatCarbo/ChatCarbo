@@ -8,7 +8,7 @@ Mon rôle sur chaque projet : définir le besoin, écrire la spécification, rel
 
 | Projet | Ce qu'il fait | Statut |
 |---|---|---|
-| [**€scarcell**](https://github.com/ChatCarbo/escarcell) 🆕 | Suivi local de l'épargne (anciennement Escarcelle) : livrets réglementés (intérêts par quinzaine, meilleur moment pour verser ou retirer) et PEA (cours automatiques, plus-values, dividendes nets, alertes, analyse technique) ; en préparation : import des relevés (BoursoBank, Fortuneo, Moning), calendrier des dividendes et sauvegarde chiffrée | v0.3 publiée, 0.4 en cours ; spécification publiée, 160+ tests dont 600 scénarios de livrets vérifiés par un calcul indépendant, intégration continue |
+| [**€scarcell**](https://github.com/ChatCarbo/escarcell) 🆕 | Suivi local de l'épargne (anciennement Escarcelle) : livrets réglementés (intérêts par quinzaine, meilleur moment pour verser ou retirer, import du relevé bancaire) et PEA (cours, dividendes nets, calendrier des dividendes, rééquilibrage, simulation d'un retrait, analyse technique) ; import des exports BoursoBank, Fortuneo et Moning, sauvegarde chiffrée | v0.4 ; spécification publiée, 200+ tests dont 600 scénarios de livrets vérifiés par un calcul indépendant, intégration continue |
 | [**PlotFlora**](https://github.com/ChatCarbo/plotflora) | Planification de jardin sur vue aérienne IGN ou plan dessiné : massifs, haies, plantes isolées, et un algorithme explicable qui classe les plantes adaptées sur 100 points et calcule les quantités | v1.2 (détection du contour du jardin, ambiances, mode d'emploi), spécification publiée, 35+ tests unitaires |
 | [**Kip**](https://github.com/ChatCarbo/Kip) | Gestionnaire de mots de passe local : Argon2id + XChaCha20-Poly1305, verrouillage automatique, import CSV / Bitwarden / KeePassXC | Le plus abouti, 150+ tests unitaires |
 
@@ -34,7 +34,7 @@ I work in industry on technical studies and troubleshooting, and I am self-taugh
 
 My role on each project: define the need, write the specification, review and steer the generated code, test on Windows, then fix and release.
 
-- **[€scarcell](https://github.com/ChatCarbo/escarcell)** (formerly Escarcelle; new, v0.3 released, 0.4 in progress): local savings tracker for French regulated savings accounts and PEA, with automatic quotes, net dividends, alerts and technical analysis; statement import, dividend calendar and encrypted backup coming in 0.4. Specification published, 160+ tests including 600 generated scenarios checked against an independent calculation, continuous integration.
+- **[€scarcell](https://github.com/ChatCarbo/escarcell)** (formerly Escarcelle; new, v0.4): local savings tracker for French regulated savings accounts and PEA: fortnight-based interest, bank statement import, net dividends and dividend calendar, rebalancing, withdrawal tax simulation, technical analysis, encrypted backup. Specification published, 200+ tests including 600 generated scenarios checked against an independent calculation, continuous integration.
 - **[PlotFlora](https://github.com/ChatCarbo/plotflora)** (v1.2): garden planner on IGN aerial imagery or a drawn plan, with an explainable 100-point plant suitability score; specification published.
 - **[Kip](https://github.com/ChatCarbo/Kip)**: local password manager (Argon2id + XChaCha20-Poly1305), my most mature project, 150+ unit tests.
 
