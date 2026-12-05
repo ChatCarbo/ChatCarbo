@@ -10,7 +10,8 @@ Mon rôle sur chaque projet : définir le besoin, écrire la spécification, rel
 |---|---|---|
 | [**€scarcell**](https://github.com/ChatCarbo/escarcell) 🆕 | Suivi local de l'épargne (anciennement Escarcelle) : livrets réglementés (intérêts par quinzaine, meilleur moment pour verser ou retirer), PEA et PEA-PME (dividendes, rééquilibrage, simulation d'un retrait, analyse technique), analyse des actions Euronext avec critères personnels et liste de surveillance, évolution du patrimoine ; import des relevés, sauvegarde chiffrée automatique, mode démo. Pour Windows, Linux et Raspberry Pi | v0.7 ; spécification publiée, 320+ tests dont 600 scénarios de livrets vérifiés par un calcul indépendant et des tests de compatibilité avec chaque version publiée, intégration continue |
 | [**PlotFlora**](https://github.com/ChatCarbo/plotflora) | Planification de jardin sur vue aérienne IGN ou plan dessiné : massifs, haies, plantes isolées, et un algorithme explicable qui classe les plantes adaptées sur 100 points et calcule les quantités | v1.2 (détection du contour du jardin, ambiances, mode d'emploi), spécification publiée, 35+ tests unitaires |
-| [**Kip**](https://github.com/ChatCarbo/Kip) | Gestionnaire de mots de passe local : Argon2id + XChaCha20-Poly1305, verrouillage automatique, import CSV / Bitwarden / KeePassXC | Le plus abouti, 150+ tests unitaires |
+| **Veloquin** | Navigateur web minimaliste sur le moteur Servo : un seul onglet, aucune trace conservée après fermeture, blocage des publicités et des traqueurs, une barre unique pour les adresses, la recherche et les favoris | Prétest, dépôt privé pour l'instant : étude de faisabilité de Servo, fenêtre et interface fonctionnelles, intégration continue |
+| [**Kip**](https://github.com/ChatCarbo/Kip) | Gestionnaire de mots de passe local : Argon2id + XChaCha20-Poly1305, verrouillage automatique, import CSV / Bitwarden / KeePassXC | Archivé : projet d'apprentissage, non maintenu, 150+ tests unitaires |
 
 #### Ma méthode
 
@@ -21,7 +22,7 @@ Mon rôle sur chaque projet : définir le besoin, écrire la spécification, rel
 
 **Prochaines étapes :** étendre l'intégration continue (fmt, clippy, tests), déjà en place sur €scarcell, à tous les dépôts, et vérifier les calculs d'€scarcell sur de vrais relevés.
 
-**Outils :** Rust (egui, iced, Tauri), Svelte, SQLite, Python, Git, PowerShell, Notepad++, Windows.
+**Outils :** Rust (egui, iced, Slint, Tauri, Servo), Svelte, SQLite, Python, Git, PowerShell, Notepad++, Windows.
 
 ---
 
@@ -36,7 +37,8 @@ My role on each project: define the need, write the specification, review and st
 
 - **[€scarcell](https://github.com/ChatCarbo/escarcell)** (formerly Escarcelle; new, v0.7): local savings tracker for French regulated savings accounts, PEA and PEA-PME: fortnight-based interest, dividends, rebalancing, withdrawal tax simulation, Euronext stock analysis with personal criteria and watchlist, net worth history, statement import, automatic encrypted backup, demo mode. Windows, Linux and Raspberry Pi. Specification published, 320+ tests including 600 generated scenarios checked against an independent calculation and compatibility tests against every released version, continuous integration.
 - **[PlotFlora](https://github.com/ChatCarbo/plotflora)** (v1.2): garden planner on IGN aerial imagery or a drawn plan, with an explainable 100-point plant suitability score; specification published.
-- **[Kip](https://github.com/ChatCarbo/Kip)**: local password manager (Argon2id + XChaCha20-Poly1305), my most mature project, 150+ unit tests.
+- **Veloquin** (pre-test, private repository for now): minimalist single-tab web browser on the Servo engine, with no trace kept after closing, built-in ad and tracker blocking, and one bar for addresses, search and bookmarks.
+- **[Kip](https://github.com/ChatCarbo/Kip)** (archived): local password manager (Argon2id + XChaCha20-Poly1305), a learning project, no longer maintained, 150+ unit tests.
 
 **Next:** extend CI (already on €scarcell) to every repo, and check €scarcell's figures against real bank statements.
 
