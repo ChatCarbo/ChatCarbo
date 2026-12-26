@@ -13,7 +13,7 @@ Je travaille dans l'industrie, sur des études techniques et de la recherche de 
 - **Tous les transports d'Île-de-France** : métro, RER, Transilien, tram, bus, Vélib et vélo, avec temps réel, info trafic, guidage « Descends à la prochaine » et affluence estimée.
 - **Moteur vérifié** : calculateur RAPTOR contrôlé contre un calcul exhaustif, et trajets comparés automatiquement aux calculateurs officiels (Île-de-France Mobilités, SNCF, Grenoble).
 - **Sobriété mesurée** sur un même téléphone, face à quatre applis concurrentes : la plus légère en mémoire (230 Mo en moyenne sur 10 essais) et en taille (57 Mo installés) ; carte hors ligne en option de 105 Mo.
-- **Toute la France en bêta** : plus de 350 réseaux de métropole et d'outre-mer, chacun marqué « vérifié » ou « au mieux ».
+- **Toute la France en bêta** : plus de 350 réseaux de métropole et d'outre-mer, horaires publiés automatiquement chaque semaine et contrôlés auprès des sources officielles ; chaque ligne est marquée « essayée à bord », « comparée au calculateur officiel » ou « au mieux ». Chiffres du CO₂ contrôlés chaque mois face à l'ADEME.
 - **Distribution** : APK signés sur GitHub, publication sur Google Play en cours, F-Droid prévu en juin 2027. 
 
 <br clear="right">
@@ -54,7 +54,7 @@ I work in industry on technical studies and troubleshooting, and I am self-taugh
 - **All Île-de-France transport**: metro, RER, Transilien, tram, bus, Vélib and cycling, with real-time departures, traffic info, "get off at the next stop" guidance and estimated crowding.
 - **Verified router**: RAPTOR checked against an exhaustive calculation, and journeys automatically compared with official journey planners (Île-de-France Mobilités, SNCF, Grenoble).
 - **Measured frugality** on the same phone against four competing apps: lightest in memory (230 MB on average over 10 runs) and size (57 MB installed); optional 105 MB offline map.
-- **All of France in beta**: 350+ networks in metropolitan France and overseas, each marked as verified or best effort.
+- **All of France in beta**: 350+ networks in metropolitan France and overseas, timetables published automatically every week and checked against official sources; each line is marked as tested on board, compared with the official planner, or best effort. CO₂ figures checked monthly against ADEME data.
 - **Distribution**: signed APKs on GitHub, Google Play release in progress, F-Droid planned for June 2027.
 
 #### Other projects
