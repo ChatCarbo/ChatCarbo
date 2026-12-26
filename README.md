@@ -55,7 +55,7 @@ I work in industry on technical studies and troubleshooting, and I am self-taugh
 - **Verified router**: RAPTOR checked against an exhaustive calculation, and journeys automatically compared with official journey planners (Île-de-France Mobilités, SNCF, Grenoble).
 - **Measured frugality** on the same phone against four competing apps: lightest in memory (230 MB on average over 10 runs) and size (57 MB installed); optional 105 MB offline map.
 - **All of France in beta**: 350+ networks in metropolitan France and overseas, each marked as verified or best effort.
-- **Distribution**: signed APKs on GitHub, Google Play release in progress, F-Droid planned for June 2027. Real-time quota granted by Île-de-France Mobilités.
+- **Distribution**: signed APKs on GitHub, Google Play release in progress, F-Droid planned for June 2027.
 
 #### Other projects
 
