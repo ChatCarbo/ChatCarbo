@@ -23,7 +23,7 @@ Je travaille dans l'industrie, sur des études techniques et de la recherche de 
 | Projet | Ce qu'il fait | Statut |
 |---|---|---|
 | [**€scarcell**](https://github.com/ChatCarbo/escarcell) | Suivi local de l'épargne : livrets réglementés, PEA et PEA-PME, simulation fiscale. Windows, Linux, Raspberry Pi | En pause, v0.8 utilisable, 370+ tests |
-| [**PlotFlora**](https://github.com/ChatCarbo/plotflora) | Planification de jardin sur vue aérienne IGN, avec un classement explicable des plantes adaptées | v1.2 |
+| [**PlotFlora**](https://github.com/ChatCarbo/plotflora) | Planification de jardin sur vue aérienne IGN, avec un classement explicable des plantes adaptées | En pause, v1.2 utilisable |
 | [**Veloquin**](https://github.com/ChatCarbo/Veloquin) | Navigateur web minimaliste sur le moteur Servo, sans trace et avec blocage des traqueurs | En pause, v0.6 |
 | [**Kip**](https://github.com/ChatCarbo/Kip) | Gestionnaire de mots de passe local (Argon2id, XChaCha20-Poly1305) | Archivé : projet d'apprentissage |
 
@@ -60,7 +60,7 @@ I work in industry on technical studies and troubleshooting, and I am self-taugh
 #### Other projects
 
 - **[€scarcell](https://github.com/ChatCarbo/escarcell)** (on hold, v0.8 usable): local savings tracker for French regulated savings accounts, PEA and PEA-PME, with tax simulation. Windows, Linux, Raspberry Pi. 370+ tests.
-- **[PlotFlora](https://github.com/ChatCarbo/plotflora)** (v1.2): garden planner on IGN aerial imagery, with an explainable plant suitability ranking.
+- **[PlotFlora](https://github.com/ChatCarbo/plotflora)** (on hold, v1.2 usable): garden planner on IGN aerial imagery, with an explainable plant suitability ranking.
 - **[Veloquin](https://github.com/ChatCarbo/Veloquin)** (on hold, v0.6): minimalist web browser on the Servo engine, with no trace kept and tracker blocking.
 - **[Kip](https://github.com/ChatCarbo/Kip)** (archived): local password manager, a learning project.
 
