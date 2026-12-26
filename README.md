@@ -14,7 +14,7 @@ Je travaille dans l'industrie, sur des études techniques et de la recherche de 
 - **Moteur vérifié** : calculateur RAPTOR contrôlé contre un calcul exhaustif, et trajets comparés automatiquement aux calculateurs officiels (Île-de-France Mobilités, SNCF, Grenoble).
 - **Sobriété mesurée** sur un même téléphone, face à quatre applis concurrentes : la plus légère en mémoire (230 Mo en moyenne sur 10 essais) et en taille (57 Mo installés) ; carte hors ligne en option de 105 Mo.
 - **Toute la France en bêta** : plus de 350 réseaux de métropole et d'outre-mer, chacun marqué « vérifié » ou « au mieux ».
-- **Distribution** : APK signés sur GitHub, publication sur Google Play en cours, F-Droid prévu en juin 2027. Quota temps réel accordé par Île-de-France Mobilités.
+- **Distribution** : APK signés sur GitHub, publication sur Google Play en cours, F-Droid prévu en juin 2027. 
 
 <br clear="right">
 
