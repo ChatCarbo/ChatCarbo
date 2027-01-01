@@ -8,12 +8,12 @@ Je travaille dans l'industrie, sur des études techniques et de la recherche de 
 
 **Application Android libre de transports en commun : itinéraires calculés sur le téléphone, même sans réseau, et CO₂ économisé par rapport à la voiture. Sans publicité, sans pistage, sans services Google.**
 
-[**📥 Télécharger la v1.0.5**](https://github.com/ChatCarbo/CarboGO/releases/latest) (Île-de-France) · [**🧪 Essayer la bêta**](https://github.com/ChatCarbo/CarboGO/releases/tag/v2.0.0-beta.2) (toute la France) · [Code source](https://github.com/ChatCarbo/CarboGO)
+[**📥 Télécharger la v2.0.0**](https://github.com/ChatCarbo/CarboGO/releases/latest) (toute la France) · [Version Île-de-France 1.0.7](https://github.com/ChatCarbo/CarboGO/releases/tag/v1.0.7) · [Code source](https://github.com/ChatCarbo/CarboGO)
 
 - **Tous les transports d'Île-de-France** : métro, RER, Transilien, tram, bus, Vélib et vélo, avec temps réel, info trafic, guidage « Descends à la prochaine » et affluence estimée.
 - **Moteur vérifié** : calculateur RAPTOR contrôlé contre un calcul exhaustif, et trajets comparés automatiquement aux calculateurs officiels (Île-de-France Mobilités, SNCF, Grenoble).
 - **Sobriété mesurée** sur un même téléphone, face à quatre applis concurrentes : la plus légère des quatre testées en mémoire (230 Mo en moyenne sur 10 essais) et en taille (57 Mo installés) ; carte hors ligne en option de 105 Mo.
-- **Toute la France en bêta** : plus de 350 réseaux de métropole et d'outre-mer, horaires publiés automatiquement chaque semaine et contrôlés auprès des sources officielles ; chaque ligne est marquée « essayée à bord », « comparée au calculateur officiel » ou « au mieux ». Chiffres du CO₂ contrôlés chaque mois face à l'ADEME.
+- **Toute la France** : plus de 350 réseaux de métropole et d'outre-mer, horaires publiés automatiquement chaque semaine et contrôlés auprès des sources officielles ; chaque ligne est marquée « essayée à bord », « comparée au calculateur officiel » ou « au mieux ». Chiffres du CO₂ contrôlés chaque mois face à l'ADEME.
 - **Distribution** : APK signés sur GitHub, publication sur Google Play en cours, F-Droid prévu en juin 2027. 
 
 <br clear="right">
@@ -49,12 +49,12 @@ I work in industry on technical studies and troubleshooting, and I am self-taugh
 
 **Free Android public transport app: journeys computed on the phone, even without network, and CO₂ saved compared with driving. No ads, no tracking, no Google services.**
 
-[**📥 Download v1.0.5**](https://github.com/ChatCarbo/CarboGO/releases/latest) (Île-de-France) · [**🧪 Try the beta**](https://github.com/ChatCarbo/CarboGO/releases/tag/v2.0.0-beta.2) (all of France) · [Source code](https://github.com/ChatCarbo/CarboGO)
+[**📥 Download v2.0.0**](https://github.com/ChatCarbo/CarboGO/releases/latest) (all of France) · [Île-de-France version 1.0.7](https://github.com/ChatCarbo/CarboGO/releases/tag/v1.0.7) · [Source code](https://github.com/ChatCarbo/CarboGO)
 
 - **All Île-de-France transport**: metro, RER, Transilien, tram, bus, Vélib and cycling, with real-time departures, traffic info, "get off at the next stop" guidance and estimated crowding.
 - **Verified router**: RAPTOR checked against an exhaustive calculation, and journeys automatically compared with official journey planners (Île-de-France Mobilités, SNCF, Grenoble).
 - **Measured frugality** on the same phone against four competing apps: lightest of the four tested in memory (230 MB on average over 10 runs) and size (57 MB installed); optional 105 MB offline map.
-- **All of France in beta**: 350+ networks in metropolitan France and overseas, timetables published automatically every week and checked against official sources; each line is marked as tested on board, compared with the official planner, or best effort. CO₂ figures checked monthly against ADEME data.
+- **All of France**: 350+ networks in metropolitan France and overseas, timetables published automatically every week and checked against official sources; each line is marked as tested on board, compared with the official planner, or best effort. CO₂ figures checked monthly against ADEME data.
 - **Distribution**: signed APKs on GitHub, Google Play release in progress, F-Droid planned for June 2027.
 
 #### Other projects
